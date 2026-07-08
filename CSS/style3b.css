@@ -1,0 +1,50 @@
+#h2{
+    color: blue;
+    text-align: center;
+}
+#para1{
+    color: white;
+    background-color: blue;
+    height: 30px;
+}
+#para2{
+    color: white;
+    background-color: green;
+    height: 30px;
+}
+#para3{
+    color: white;
+    background-color: orange;
+    height: 30px;
+}
+.h1{
+    color: darkgreen;
+}
+#para4{
+    color: brown;
+    background-color: antiquewhite;
+}
+#para5{
+    color: brown;
+    background-color: antiquewhite;
+}
+#para6{
+    color: brown;
+    background-color: antiquewhite;
+}
+
+
+
+#f1{
+color: aqua;
+   border: 2px solid blue;
+   padding: 9px;
+   border-radius: 8px;
+   
+}
+#field2{
+    background-color: green;
+    color: black;
+    border:2px dashed darkblue;
+    padding: 9px;
+}
